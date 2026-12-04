@@ -72,3 +72,9 @@ The reasoning behind this three-page prototype is outlined in [03 — Website re
 *The campaign tested the existing website, not the proposed redesign. The captured results cover 13 September–31 October 2026. Follow-up checks highlighted outdated or broken e-commerce components, informing the redesign phase's focus on maintainability.*
 
 The robot's implementation remains private. This repository presents the public case study and selected evidence; it does not include private application code or operational data.
+
+## Copyright and reuse
+
+Copyright © 2026 TidyWeb. All rights reserved for TidyWeb's original case-study writing, editorial structure, and presentation. This repository is public, so GitHub users may view and fork it within GitHub under GitHub's Terms of Service. That does not grant a general licence to reuse TidyWeb material outside GitHub. Please get TidyWeb's written permission before copying, adapting, redistributing, publishing, or commercially using it.
+
+PickArt's name and brand, archival photographs, print imagery, screenshots, and other third-party or platform material remain the property of their respective rights holders. This notice does not claim those materials or grant permission to reuse them. See [LICENSE](LICENSE).
